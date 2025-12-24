@@ -11,5 +11,7 @@ The goal is to achieve extremely high performance with minimal latency.
 ## X Plane 12 SDK download:
 https://developer.x-plane.com/sdk/plugin-sdk-downloads/
 
+I used "X-Plane SDK 4.2.0 for Windows, Linux and Mac ZIP (X-Plane 12.3.0 & newer)"
+
 ## Meta Quest 3 App:
 https://github.com/lovecode1/XPlane-12--Meta-Quest--Unity-App
