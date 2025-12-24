@@ -1,0 +1,459 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		530CCBC22EB9EE5500CCA3C9 /* CameraUi.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 530CCBC12EB9EE5500CCA3C9 /* CameraUi.cpp */; };
+		538638622EBB4B7800C7911A /* Utils.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 538638612EBB4B7800C7911A /* Utils.cpp */; };
+		538638662EBCA13500C7911A /* UI_Menu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 538638652EBCA13500C7911A /* UI_Menu.cpp */; };
+		538638692EBF6BF700C7911A /* MessageBox.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 538638682EBF6BF700C7911A /* MessageBox.cpp */; };
+		53E7B41D2EB6CB1900B507DD /* CameraControl.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 53E7B41C2EB6CB1900B507DD /* CameraControl.cpp */; };
+		53E7B4202EB6D28C00B507DD /* ScreenCapture.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 53E7B41F2EB6D28C00B507DD /* ScreenCapture.cpp */; };
+		53E7B4292EB9947E00B507DD /* UploadQueue.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 53E7B4282EB9947E00B507DD /* UploadQueue.cpp */; };
+		53E7B42A2EB9947E00B507DD /* LogBuffer.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 53E7B4252EB9947E00B507DD /* LogBuffer.cpp */; };
+		53E7B42C2EB9947E00B507DD /* EncodingQueue.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 53E7B4232EB9947E00B507DD /* EncodingQueue.cpp */; };
+		53E7B42F2EB9973900B507DD /* MyVR_Plugin.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 53E7B42E2EB9973900B507DD /* MyVR_Plugin.cpp */; };
+		53FC8E1C2F0B123400A1F9D0 /* Analytics.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 53FC8E1A2F0B123400A1F9D0 /* Analytics.cpp */; };
+		53FC8E212F0B5B3500A1F9D0 /* AdbHandler.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 53FC8E202F0B5B3500A1F9D0 /* AdbHandler.cpp */; };
+		53FC8F332F0C000100A1F9D0 /* SpecificPlaneHandling.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 53FC8F312F0C000100A1F9D0 /* SpecificPlaneHandling.cpp */; };
+		53FC8F362F0C0F2E00A1F9D0 /* ImageEncoding.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 53FC8F352F0C0F2E00A1F9D0 /* ImageEncoding.cpp */; };
+		53FC8F3A2F0C0F2E00A1F9D0 /* SettingsUI.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 53FC8F392F0C0F2E00A1F9D0 /* SettingsUI.cpp */; };
+		D6A7BDAA16A1DEA200D1426A /* OpenGL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D6A7BDA916A1DEA200D1426A /* OpenGL.framework */; };
+		D6A7BDC116A1DEC000D1426A /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D6A7BDC016A1DEC000D1426A /* CoreFoundation.framework */; };
+		D6A7BDF116A1DED200D1426A /* XPLM.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D6A7BDF016A1DED200D1426A /* XPLM.framework */; };
+		D6A7BDF316A1DED200D1426A /* XPWidgets.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D6A7BDF216A1DED200D1426A /* XPWidgets.framework */; };
+		D6A7BDF416A1DED200D1426B /* libcurl.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = D6A7BDF516A1DED200D1426B /* libcurl.tbd */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		530CCBC02EB9EE5500CCA3C9 /* CameraUi.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CameraUi.h; sourceTree = "<group>"; };
+		530CCBC12EB9EE5500CCA3C9 /* CameraUi.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = CameraUi.cpp; sourceTree = "<group>"; };
+		538638612EBB4B7800C7911A /* Utils.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Utils.cpp; sourceTree = "<group>"; };
+		538638632EBB4BB700C7911A /* Utils.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Utils.h; sourceTree = "<group>"; };
+		538638642EBCA13500C7911A /* UI_Menu.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UI_Menu.h; sourceTree = "<group>"; };
+		538638652EBCA13500C7911A /* UI_Menu.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = UI_Menu.cpp; sourceTree = "<group>"; };
+		538638672EBF6BF700C7911A /* MessageBox.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MessageBox.h; sourceTree = "<group>"; };
+		538638682EBF6BF700C7911A /* MessageBox.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = MessageBox.cpp; sourceTree = "<group>"; };
+		539CE2D82CF495D100914764 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		53E7B41B2EB6CB1900B507DD /* CameraControl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CameraControl.h; sourceTree = "<group>"; };
+		53E7B41C2EB6CB1900B507DD /* CameraControl.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = CameraControl.cpp; sourceTree = "<group>"; };
+		53E7B41E2EB6D28C00B507DD /* ScreenCapture.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ScreenCapture.h; sourceTree = "<group>"; };
+		53E7B41F2EB6D28C00B507DD /* ScreenCapture.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ScreenCapture.cpp; sourceTree = "<group>"; };
+		53E7B4222EB9947E00B507DD /* EncodingQueue.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = EncodingQueue.h; sourceTree = "<group>"; };
+		53E7B4232EB9947E00B507DD /* EncodingQueue.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = EncodingQueue.cpp; sourceTree = "<group>"; };
+		53E7B4242EB9947E00B507DD /* LogBuffer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LogBuffer.h; sourceTree = "<group>"; };
+		53E7B4252EB9947E00B507DD /* LogBuffer.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = LogBuffer.cpp; sourceTree = "<group>"; };
+		53E7B4272EB9947E00B507DD /* UploadQueue.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UploadQueue.h; sourceTree = "<group>"; };
+		53E7B4282EB9947E00B507DD /* UploadQueue.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = UploadQueue.cpp; sourceTree = "<group>"; };
+		53E7B42E2EB9973900B507DD /* MyVR_Plugin.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = MyVR_Plugin.cpp; sourceTree = "<group>"; };
+		53FC8E1A2F0B123400A1F9D0 /* Analytics.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Analytics.cpp; sourceTree = "<group>"; };
+		53FC8E1B2F0B123400A1F9D0 /* Analytics.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Analytics.h; sourceTree = "<group>"; };
+		53FC8E1F2F0B5B3500A1F9D0 /* AdbHandler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AdbHandler.h; sourceTree = "<group>"; };
+		53FC8E202F0B5B3500A1F9D0 /* AdbHandler.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = AdbHandler.cpp; sourceTree = "<group>"; };
+		53FC8F302F0C000100A1F9D0 /* SpecificPlaneHandling.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SpecificPlaneHandling.h; sourceTree = "<group>"; };
+		53FC8F312F0C000100A1F9D0 /* SpecificPlaneHandling.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = SpecificPlaneHandling.cpp; sourceTree = "<group>"; };
+		53FC8F342F0C0F2E00A1F9D0 /* ImageEncoding.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ImageEncoding.h; sourceTree = "<group>"; };
+		53FC8F352F0C0F2E00A1F9D0 /* ImageEncoding.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ImageEncoding.cpp; sourceTree = "<group>"; };
+		53FC8F382F0C0F2E00A1F9D0 /* SettingsUI.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SettingsUI.h; sourceTree = "<group>"; };
+		53FC8F392F0C0F2E00A1F9D0 /* SettingsUI.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = SettingsUI.cpp; sourceTree = "<group>"; };
+		D607B19909A556E400699BC3 /* X-Plane-12-VR_Camera.xpl */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.dylib"; includeInIndex = 0; path = "X-Plane-12-VR_Camera.xpl"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D6A7BDA916A1DEA200D1426A /* OpenGL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGL.framework; path = System/Library/Frameworks/OpenGL.framework; sourceTree = SDKROOT; };
+		D6A7BDC016A1DEC000D1426A /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
+		D6A7BDF016A1DED200D1426A /* XPLM.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XPLM.framework; path = SDK/Libraries/Mac/XPLM.framework; sourceTree = "<group>"; };
+		D6A7BDF216A1DED200D1426A /* XPWidgets.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XPWidgets.framework; path = SDK/Libraries/Mac/XPWidgets.framework; sourceTree = "<group>"; };
+		D6A7BDF516A1DED200D1426B /* libcurl.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libcurl.tbd; path = usr/lib/libcurl.tbd; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D607B19709A556E400699BC3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D6A7BDAA16A1DEA200D1426A /* OpenGL.framework in Frameworks */,
+				D6A7BDC116A1DEC000D1426A /* CoreFoundation.framework in Frameworks */,
+				D6A7BDF116A1DED200D1426A /* XPLM.framework in Frameworks */,
+				D6A7BDF316A1DED200D1426A /* XPWidgets.framework in Frameworks */,
+				D6A7BDF416A1DED200D1426B /* libcurl.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		53E7B4212EB9947300B507DD /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				53FC8F302F0C000100A1F9D0 /* SpecificPlaneHandling.h */,
+				53FC8F312F0C000100A1F9D0 /* SpecificPlaneHandling.cpp */,
+				53FC8F382F0C0F2E00A1F9D0 /* SettingsUI.h */,
+				53FC8F392F0C0F2E00A1F9D0 /* SettingsUI.cpp */,
+				53FC8F342F0C0F2E00A1F9D0 /* ImageEncoding.h */,
+				53FC8F352F0C0F2E00A1F9D0 /* ImageEncoding.cpp */,
+				530CCBC02EB9EE5500CCA3C9 /* CameraUi.h */,
+				530CCBC12EB9EE5500CCA3C9 /* CameraUi.cpp */,
+				53E7B4222EB9947E00B507DD /* EncodingQueue.h */,
+				53E7B4232EB9947E00B507DD /* EncodingQueue.cpp */,
+				53E7B4242EB9947E00B507DD /* LogBuffer.h */,
+				53E7B4252EB9947E00B507DD /* LogBuffer.cpp */,
+				53E7B4272EB9947E00B507DD /* UploadQueue.h */,
+				53E7B4282EB9947E00B507DD /* UploadQueue.cpp */,
+				538638612EBB4B7800C7911A /* Utils.cpp */,
+				538638632EBB4BB700C7911A /* Utils.h */,
+				538638642EBCA13500C7911A /* UI_Menu.h */,
+				538638652EBCA13500C7911A /* UI_Menu.cpp */,
+				538638672EBF6BF700C7911A /* MessageBox.h */,
+				538638682EBF6BF700C7911A /* MessageBox.cpp */,
+				53FC8E1F2F0B5B3500A1F9D0 /* AdbHandler.h */,
+				53FC8E202F0B5B3500A1F9D0 /* AdbHandler.cpp */,
+				53FC8E1B2F0B123400A1F9D0 /* Analytics.h */,
+				53FC8E1A2F0B123400A1F9D0 /* Analytics.cpp */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		AC4E46B809C2E0B3006B7E1B /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				53E7B42E2EB9973900B507DD /* MyVR_Plugin.cpp */,
+				53E7B41B2EB6CB1900B507DD /* CameraControl.h */,
+				53E7B41C2EB6CB1900B507DD /* CameraControl.cpp */,
+				53E7B41E2EB6D28C00B507DD /* ScreenCapture.h */,
+				53E7B41F2EB6D28C00B507DD /* ScreenCapture.cpp */,
+				53E7B4212EB9947300B507DD /* Helpers */,
+			);
+			name = Source;
+			sourceTree = "<group>";
+		};
+		D607B15F09A5563000699BC3 = {
+			isa = PBXGroup;
+			children = (
+				539CE2D82CF495D100914764 /* README.md */,
+				D6A7BDAD16A1DEA700D1426A /* Frameworks */,
+				AC4E46B809C2E0B3006B7E1B /* Source */,
+				D607B19A09A556E400699BC3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D607B19A09A556E400699BC3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D607B19909A556E400699BC3 /* X-Plane-12-VR_Camera.xpl */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D6A7BDAD16A1DEA700D1426A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D6A7BDC016A1DEC000D1426A /* CoreFoundation.framework */,
+				D6A7BDA916A1DEA200D1426A /* OpenGL.framework */,
+				D6A7BDF016A1DED200D1426A /* XPLM.framework */,
+				D6A7BDF216A1DED200D1426A /* XPWidgets.framework */,
+				D6A7BDF516A1DED200D1426B /* libcurl.tbd */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D607B19809A556E400699BC3 /* X-Plane-12-VR_Camera */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D607B19B09A556E400699BC3 /* Build configuration list for PBXNativeTarget "X-Plane-12-VR_Camera" */;
+			buildPhases = (
+				D607B19609A556E400699BC3 /* Sources */,
+				D607B19709A556E400699BC3 /* Frameworks */,
+				D6F1C5D02B7A4E1D00D4E3A1 /* CopyPluginToXPlane */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "X-Plane-12-VR_Camera";
+			productName = StarterPlugin;
+			productReference = D607B19909A556E400699BC3 /* X-Plane-12-VR_Camera.xpl */;
+			productType = "com.apple.product-type.library.dynamic";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D607B16109A5563100699BC3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+			};
+			buildConfigurationList = D607B16209A5563100699BC3 /* Build configuration list for PBXProject "X-Plane-12-VR_Camera" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				English,
+				Japanese,
+				French,
+				German,
+			);
+			mainGroup = D607B15F09A5563000699BC3;
+			productRefGroup = D607B19A09A556E400699BC3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D607B19809A556E400699BC3 /* X-Plane-12-VR_Camera */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		D6F1C5D02B7A4E1D00D4E3A1 /* CopyPluginToXPlane */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = CopyPluginToXPlane;
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nOUTPUT=\"$BUILT_PRODUCTS_DIR/$EXECUTABLE_PATH\"\nTARGET=\"$HOME/X-Plane 12/Resources/plugins/Mac_VR/64/mac.xpl\"\nmkdir -p \"$(dirname \"$TARGET\")\"\n/usr/bin/install -m 755 \"$OUTPUT\" \"$TARGET\"\n/usr/bin/codesign --force --sign - --timestamp=none \"$TARGET\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D607B19609A556E400699BC3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				53FC8E1C2F0B123400A1F9D0 /* Analytics.cpp in Sources */,
+				53E7B41D2EB6CB1900B507DD /* CameraControl.cpp in Sources */,
+				538638692EBF6BF700C7911A /* MessageBox.cpp in Sources */,
+				538638662EBCA13500C7911A /* UI_Menu.cpp in Sources */,
+				530CCBC22EB9EE5500CCA3C9 /* CameraUi.cpp in Sources */,
+				53E7B4202EB6D28C00B507DD /* ScreenCapture.cpp in Sources */,
+				53FC8F332F0C000100A1F9D0 /* SpecificPlaneHandling.cpp in Sources */,
+				538638622EBB4B7800C7911A /* Utils.cpp in Sources */,
+				53E7B4292EB9947E00B507DD /* UploadQueue.cpp in Sources */,
+				53E7B42A2EB9947E00B507DD /* LogBuffer.cpp in Sources */,
+				53E7B42F2EB9973900B507DD /* MyVR_Plugin.cpp in Sources */,
+				53FC8F3A2F0C0F2E00A1F9D0 /* SettingsUI.cpp in Sources */,
+				53E7B42C2EB9947E00B507DD /* EncodingQueue.cpp in Sources */,
+				53FC8F362F0C0F2E00A1F9D0 /* ImageEncoding.cpp in Sources */,
+				53FC8E212F0B5B3500A1F9D0 /* AdbHandler.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D607B16309A5563100699BC3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_64_BIT)";
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DYLIB_COMPATIBILITY_VERSION = "";
+				DYLIB_CURRENT_VERSION = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				EXECUTABLE_EXTENSION = xpl;
+				FRAMEWORK_SEARCH_PATHS = "$(XPSDK_ROOT)/Libraries/Mac";
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"APL=1",
+					"IBM=0",
+					"LIN=0",
+					"XPLM200=1",
+					"XPLM210=1",
+					"XPLM300=1",
+					"XPLM301=1",
+					"XPLM302=1",
+					"XPLM303=1",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = YES;
+				GCC_VERSION = "";
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(XPSDK_ROOT)/CHeaders/Widgets",
+					"$(XPSDK_ROOT)/CHeaders/XPLM",
+					/opt/homebrew/include,
+					"$(HEADER_SEARCH_PATHS)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					/opt/homebrew/lib,
+					"$(LIBRARY_SEARCH_PATHS)",
+				);
+				MACH_O_TYPE = mh_bundle;
+				MACOSX_DEPLOYMENT_TARGET = 10.9;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_LDFLAGS = (
+					"$(OTHER_LDFLAGS)",
+					"-Wl,-exported_symbol",
+					"-Wl,_XPluginStart",
+					"-Wl,-exported_symbol",
+					"-Wl,_XPluginEnable",
+					"-Wl,-exported_symbol",
+					"-Wl,_XPluginReceiveMessage",
+					"-Wl,-exported_symbol",
+					"-Wl,_XPluginDisable",
+					"-Wl,-exported_symbol",
+					"-Wl,_XPluginStop",
+					"-lturbojpeg",
+				);
+				PRODUCT_NAME = "${TARGET_NAME}";
+				SDKROOT = macosx;
+				XPSDK_ROOT = SDK;
+			};
+			name = Debug;
+		};
+		D607B16409A5563100699BC3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_64_BIT)";
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DYLIB_COMPATIBILITY_VERSION = "";
+				DYLIB_CURRENT_VERSION = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				EXECUTABLE_EXTENSION = xpl;
+				FRAMEWORK_SEARCH_PATHS = "$(XPSDK_ROOT)/Libraries/Mac";
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"APL=1",
+					"IBM=0",
+					"LIN=0",
+					"XPLM200=1",
+					"XPLM210=1",
+					"XPLM300=1",
+					"XPLM301=1",
+					"XPLM302=1",
+					"XPLM303=1",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = YES;
+				GCC_VERSION = "";
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(XPSDK_ROOT)/CHeaders/Widgets",
+					"$(XPSDK_ROOT)/CHeaders/XPLM",
+					/opt/homebrew/include,
+					"$(HEADER_SEARCH_PATHS)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					/opt/homebrew/lib,
+					"$(LIBRARY_SEARCH_PATHS)",
+				);
+				MACH_O_TYPE = mh_bundle;
+				MACOSX_DEPLOYMENT_TARGET = 10.9;
+				OTHER_LDFLAGS = (
+					"$(OTHER_LDFLAGS)",
+					"-Wl,-exported_symbol",
+					"-Wl,_XPluginStart",
+					"-Wl,-exported_symbol",
+					"-Wl,_XPluginEnable",
+					"-Wl,-exported_symbol",
+					"-Wl,_XPluginReceiveMessage",
+					"-Wl,-exported_symbol",
+					"-Wl,_XPluginDisable",
+					"-Wl,-exported_symbol",
+					"-Wl,_XPluginStop",
+					"-lturbojpeg",
+				);
+				PRODUCT_NAME = "${TARGET_NAME}";
+				SDKROOT = macosx;
+				XPSDK_ROOT = SDK;
+			};
+			name = Release;
+		};
+		D607B19C09A556E400699BC3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.9;
+				PRODUCT_NAME = "X-Plane-12-VR_Camera";
+			};
+			name = Debug;
+		};
+		D607B19D09A556E400699BC3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.9;
+				PRODUCT_NAME = "X-Plane-12-VR_Camera";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D607B16209A5563100699BC3 /* Build configuration list for PBXProject "X-Plane-12-VR_Camera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D607B16309A5563100699BC3 /* Debug */,
+				D607B16409A5563100699BC3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D607B19B09A556E400699BC3 /* Build configuration list for PBXNativeTarget "X-Plane-12-VR_Camera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D607B19C09A556E400699BC3 /* Debug */,
+				D607B19D09A556E400699BC3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D607B16109A5563100699BC3 /* Project object */;
+}

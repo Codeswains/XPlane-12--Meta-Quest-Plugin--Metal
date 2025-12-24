@@ -1,0 +1,8 @@
+# X-Plane 12 – VR Plugin for macOS (Meta Quest 3)
+
+## What this plugin does
+
+This plugin retrieves the camera position from the VR headset and moves the X-Plane camera to match that position.
+It then captures a screenshot and uploads it back to the VR headset.
+
+The goal is to achieve extremely high performance with minimal latency.
