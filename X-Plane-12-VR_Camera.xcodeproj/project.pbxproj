@@ -30,6 +30,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		2251A31B2F2547910035FC29 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		530CCBC02EB9EE5500CCA3C9 /* CameraUi.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CameraUi.h; sourceTree = "<group>"; };
 		530CCBC12EB9EE5500CCA3C9 /* CameraUi.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = CameraUi.cpp; sourceTree = "<group>"; };
 		538638612EBB4B7800C7911A /* Utils.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Utils.cpp; sourceTree = "<group>"; };
@@ -135,6 +136,7 @@
 				D6A7BDAD16A1DEA700D1426A /* Frameworks */,
 				AC4E46B809C2E0B3006B7E1B /* Source */,
 				D607B19A09A556E400699BC3 /* Products */,
+				2251A31B2F2547910035FC29 /* .gitignore */,
 			);
 			sourceTree = "<group>";
 		};
