@@ -1,5 +1,12 @@
 # X-Plane 12 – VR Plugin for macOS (Meta Quest 2)
 
+> **Warning! Project Under Development**
+>
+> This fork of the main project is to try to implement this for Quest 2 running on MacOS Tahoe (26.x). This plugin does NOT currently work well, probably due to reliance on OpenGL which Apple has moved on from. The next steps will be to migrate the project over to Metal API calls to see if that improves performance to a useable level.
+>
+> -- *Mike*
+
+
 ## What this plugin does
 
 This plugin retrieves the camera position from the VR headset and moves the X-Plane camera to match that position.
