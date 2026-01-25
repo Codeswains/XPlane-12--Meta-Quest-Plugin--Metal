@@ -1,4 +1,4 @@
-# X-Plane 12 – VR Plugin for macOS (Meta Quest 3)
+# X-Plane 12 – VR Plugin for macOS (Meta Quest 2)
 
 ## What this plugin does
 
@@ -22,5 +22,5 @@ Most likely other version should work fine too.
 Most likely if you build it for x86_64 too it will support X Plane 11 too.
 You might also need to use an older SDK version but maybe not.
 
-## Meta Quest 3 App:
+## Meta Quest App:
 https://github.com/lovecode1/XPlane-12--Meta-Quest--Unity-App

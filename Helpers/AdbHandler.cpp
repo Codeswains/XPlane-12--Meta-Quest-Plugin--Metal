@@ -148,9 +148,9 @@ bool VerifyQuestModel(const AdbHandler::LogFn &log_fn)
     if (model != kQuestModel)
     {
         const std::string message =
-            "Unable to detect Quest 3 via adb. Detected model: \"" + (model.empty() ? "<unknown>" : model) + "\".";
+            "Unable to detect Quest 2 via adb. Detected model: \"" + (model.empty() ? "<unknown>" : model) + "\".";
         LogStep(log_fn, message);
-        MessageBox::ShowMessageBox("Quest 3 Not Detected", message);
+        MessageBox::ShowMessageBox("Quest 2 Not Detected", message);
         return false;
     }
     return true;
@@ -262,7 +262,7 @@ void AdbHandler::EnsureAdbReady(const LogFn &log_fn)
         return;
     }
 
-    LogStep(log_fn, "Initializing ADB bridge to Quest 3.");
+    LogStep(log_fn, "Initializing ADB bridge to Quest 2.");
 
     if (!CheckAdbAvailability(log_fn))
     {
@@ -272,7 +272,7 @@ void AdbHandler::EnsureAdbReady(const LogFn &log_fn)
 
     if (!VerifyQuestModel(log_fn))
     {
-        LogStep(log_fn, "Quest 3 verification failed; aborting ADB bridge setup.");
+        LogStep(log_fn, "Quest 2 verification failed; aborting ADB bridge setup.");
         return;
     }
 

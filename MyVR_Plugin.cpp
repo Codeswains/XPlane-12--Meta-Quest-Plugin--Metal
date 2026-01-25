@@ -1089,7 +1089,7 @@ private:
         float capture_ratio = 1.0f;
         if (COROP_IMAGE_CAPTURE_TO_SPEED_UP && horizontal_fov > 0.0f)
         {
-            capture_ratio = std::min(1.0f, ScreenCapture::kMetaQuest3H_FOV / horizontal_fov);
+            capture_ratio = std::min(1.0f, ScreenCapture::kMetaQuest2H_FOV / horizontal_fov);
         }
         screen_capture_.SetCaptureWidthRatio(capture_ratio);
         const float effective_horizontal_fov =

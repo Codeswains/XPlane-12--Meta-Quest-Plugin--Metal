@@ -38,8 +38,8 @@ class ScreenCapture
 public:
     using LogCallback = std::function<void(const std::string &)>;
     // Change this if you want to support other VR headsets
-    static constexpr float kMetaQuest3H_FOV = 110.0f;
-    static constexpr float kMetaQuest3V_FOV = 96.0f;
+    static constexpr float kMetaQuest2H_FOV = 104.0f;
+    static constexpr float kMetaQuest2V_FOV = 98.0f;
     static constexpr int kBytesPerPixel = 3;
     static constexpr int kPboCount = 3;
 
