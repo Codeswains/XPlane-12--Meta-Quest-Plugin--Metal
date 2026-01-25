@@ -20,7 +20,7 @@ namespace vr_image_client
 namespace
 {
 constexpr const char *kAdbExecutable = "adb";
-constexpr const char *kQuestModel = "Quest 3";
+constexpr const char *kQuestModel = "Quest 2";
 constexpr long kAdbCommandTimeoutMs = 500;
 
 struct CommandResult
