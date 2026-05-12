@@ -22,6 +22,24 @@ I used version: Version 26.5
 
 Most likely other version should work fine too.
 
+## Regression tests
+
+The repo includes a small Catch2-based CMake test harness for code that can be
+tested outside X-Plane.
+
+```sh
+cmake -S . -B build/tests -DBUILD_PLUGIN_TESTS=ON
+cmake --build build/tests
+ctest --test-dir build/tests
+```
+
+If your X-Plane SDK is not in `~/Documents/XPlane SDK/SDK`,
+pass it explicitly:
+
+```sh
+cmake -S . -B build/tests -DXPSDK_ROOT="/path/to/XPlane SDK/SDK"
+```
+
 ## X Plane 11 support:
 Most likely if you build it for x86_64 too it will support X Plane 11 too.
 You might also need to use an older SDK version but maybe not.
