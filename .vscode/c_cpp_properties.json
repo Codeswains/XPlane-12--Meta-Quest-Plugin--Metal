@@ -1,0 +1,23 @@
+{
+    "configurations": [
+        {
+            "name": "Mac",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "~/Documents/XPlane SDK/SDK/CHeaders/XPLM",
+                "~/Documents/XPlane SDK/SDK/CHeaders/Widgets"
+            ],
+            "defines": [
+                "APL=1",
+                "IBM=0",
+                "LIN=0",
+                "XPLM400=1"
+            ],
+            "compilerPath": "/usr/bin/clang",
+            "cStandard": "c17",
+            "cppStandard": "c++14",
+            "intelliSenseMode": "macos-clang-arm64"
+        }
+    ],
+    "version": 4
+}

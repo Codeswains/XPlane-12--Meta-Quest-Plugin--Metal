@@ -1,4 +1,8 @@
-# X-Plane 12 – VR Plugin for macOS (Meta Quest 3)
+# X-Plane 12 – VR Plugin for macOS (Meta Quest 2)
+
+A fork project for supporting the Meta Quest 2 headset and Apple Silicon.
+
+Original project: https://github.com/lovecode1/Meta-Quest-3-with-X-Plane-12--Main
 
 ## What this plugin does
 
@@ -11,10 +15,10 @@ The goal is to achieve extremely high performance with minimal latency.
 ## X Plane 12 SDK download:
 https://developer.x-plane.com/sdk/plugin-sdk-downloads/
 
-I used "X-Plane SDK 4.2.0 for Windows, Linux and Mac ZIP (X-Plane 12.3.0 & newer)"
+I used "X-Plane SDK 4.3.0 for Windows, Linux and Mac ZIP (X-Plane 12.4.0 & newer)"
 
 ## XCode version
-I used version: Version 16.3
+I used version: Version 26.5
 
 Most likely other version should work fine too.
 
